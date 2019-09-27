@@ -39,6 +39,12 @@ dotnet ./VimeoDownload.dll -d "https://skyfire.vimeocdn.com/test1/342688958/sep/
 set http_proxy=http://127.0.0.1:1081
 ```
 
+注：该命令为 Windows 下设置环境变量的命令，其他操作系统会有所区别，如在 Linux Bash 中为：
+
+``` bash
+export http_proxy=http://127.0.0.1:1081
+```
+
 ## 指定视频清晰度
 
 在指定视频清晰度前，首先要获取各清晰度对应的 ID：
