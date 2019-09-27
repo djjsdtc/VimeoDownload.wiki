@@ -33,6 +33,12 @@ dotnet ./VimeoDownload.dll -d "https://skyfire.vimeocdn.com/test1/342688958/sep/
 
 执行该命令后视频解析和下载时将使用地址为 `127.0.0.1`，端口为 `1081` 的 HTTP 代理服务器进行下载。
 
+也可以不在执行参数中指定代理服务器，而在系统设置（如 Windows 中的 Internet Explorer 选项）或环境变量中设置代理服务器。例如，您也可以在执行本程序前执行以下命令来设置代理服务器：
+
+``` dos
+set http_proxy=http://127.0.0.1:1081
+```
+
 ## 指定视频清晰度
 
 在指定视频清晰度前，首先要获取各清晰度对应的 ID：
