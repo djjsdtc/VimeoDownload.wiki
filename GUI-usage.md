@@ -24,12 +24,9 @@ GUI 版本的界面如下图所示。
 
 取消勾选 Merger output file using 复选框可设置不合并音视频分段。如果合并音视频分段（勾选），则可以设置使用的外部音视频合并程序。具体设置说明请参考命令行参数 [--no-merge](https://github.com/djjsdtc/VimeoDownload/wiki/Command-line-arguments#--no-merge) 和 [--merger](https://github.com/djjsdtc/VimeoDownload/wiki/Command-line-arguments#--merger) 的解释。
 
-### 设置代理
+### 网络设置
 
-在 Proxy 部分可以设置代理。具体设置说明请参考命令行参数 [--proxy](https://github.com/djjsdtc/VimeoDownload/wiki/Command-line-arguments#--proxy) 的解释。
-
-### 其他网络设置
-
+* 在 Proxy 部分可以设置代理。具体设置说明请参考命令行参数 [--proxy](https://github.com/djjsdtc/VimeoDownload/wiki/Command-line-arguments#--proxy) 的解释。
 * Timeout 文本框中可以设置超时时间，请参见 [--timeout](https://github.com/djjsdtc/VimeoDownload/wiki/Command-line-arguments#--timeout)；
 * Thread number 文本框中可以设置下载线程数，请参见 [--threads](https://github.com/djjsdtc/VimeoDownload/wiki/Command-line-arguments#--threads)；
 * Retry time 文本框中可以设置失败重试的次数，请参见 [--retry](https://github.com/djjsdtc/VimeoDownload/wiki/Command-line-arguments#--retry)。
